@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>My Resume</title>
+
+<style>
+
+header {
+background-color: blue;
+color: white;
+text-align:center;
+}
+
+header h1 {
+font-size: 50px;
+}
+nav{
+background-color:green;
+padding: 10px 0;
+text-align:center;
+}
+
+nav a{
+color: white;
+margin: 0 15px;
+}
+
+
+body {
+background-color: grey;
+}
+
+.container{
+max-width: 900px;
+margin: 20px auto;
+background-color: white;
+padding: 20px;
+border-radius: 6px;
+}
+
+section{
+margin-bottom: 30px;
+}
+
+h2{
+color: #0D6360;
+}
+
+.about-wrapper{
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+align-items: center;
+}
+
+.about-wrapper img {
+width: 140px;
+height: 140px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+table{
+
+width: 85%;
+margin: auto;
+border-collapse : collapse;
+}
+
+th{
+background-color: blue;
+color:white;
+
+}
+
+th,td{
+
+border : 1px solid;
+
+}
+
+td{
+
+text-align:center
+
+}
+
+.project-section {
+      width: 80%;
+      margin: 0 auto;
+
+    }
+.project-title {
+      text-align: left;
+      font-weight: bold;
+      margin-bottom: 0; 
+      margin-left: 0;
+
+    }
+    ul {
+      margin-top: 0;
+      margin-left: 0;
+      padding-left: 15px;
+    }
+
+
+</style>
+
+</head>
+<body>
+
+<!--Head-->
+
+<header>
+<h1>Kavuri Revathi</h1>
+<p>Aspiring SAP BTP & FIORI DEVELOPER</p>
+</header>
+
+<nav>
+<a href="#about">ABOUT</a>
+<a href="#education">EDUCATION</a>
+<a href="#projects">PROJECTS</a>
+<a href="#contant">CONTACT FORM</a>
+</nav>
+
+<!--Body-->
+
+<main class="container">
+
+<!--About section-->
+<section id="about">
+<h2>ABOUT</h2>
+<div class="about-wrapper">
+
+<img src="C:\Users\thriv\Downloads\pass photo.jpg" length=500 width=300>
+<div class="about-text">
+<p>An SAP consultant is a technical expert who assists businesses in managing productivity by aligning the SAP system's functions with their processes. They provide technical support, advise on system integration, and help with system configuration for SAP solutions. Additionally, SAP consultants design and implement solutions based on client needs, conduct training sessions, and troubleshoot issues.</p>
+</div>
+</div>
+
+
+</section>
+
+<!--education section-->
+<section id="education">
+<h2>EDUCATION</h2>
+<table border = 1>
+<tr>
+	<th>S.no</th>
+	<th>Degree</th>
+	<th>college</th>
+	<th>Percentage</th>
+</tr>
+<tr>
+	<td>1</td>
+	<td>B.tech</td>
+	<td>chalapathi institute of engineering and technology</td>
+	<td>81%</td>
+</tr>
+
+<tr>
+	<td>2</td>
+	<td>Intermediate</td>
+	<td>Maris Stella College</td>
+	<td>56%</td>
+</tr>
+<tr>
+	<td>3</td>
+	<td>school</td>
+	<td>ZPHigh School</td>
+	<td>87%
+
+
+</td>
+</tr>
+
+</table>
+</section>
+
+<!--Projects section-->
+<section id="Projects">
+<h2>PROJECTS</h2>
+<div class="project-section">
+  <p class="project-title">SAP MM – Purchase Order Flow (Beginner Project):</p>
+  <ul>
+    <li>Create a Material Master for a new product.<.li>
+
+<li>Create a Vendor Master for a supplier.</li>
+
+<li>Create a Purchase Requisition (PR) for buying materials.</li>
+
+<li>Convert the PR into a Purchase Order (PO).</li>
+
+<li>Perform Goods Receipt (MIGO) and Invoice Verification (MIRO).</li>
+</ul>
+</div>
+<div class="project-section">
+  <p class="project-title">SAP BTP Workflow – Leave Approval Process:</p>
+  <ul>
+    <li>Create a Workflow in SAP BTP Workflow Builder with form fields (Name, Dates, Reason).</li>
+
+<li>Employee submits a Leave Request through the workflow form.</li>
+
+<li>Workflow automatically sends the request to a Manager Inbox (My Inbox).</li>
+
+<li>Manager Approves/Rejects the leave request.</li>
+
+<li>Workflow sends Email Notification to employee about status..</li>
+  </ul>
+</div>
+<div class="project-section">
+  <p class="project-title">SAP Fiori – Simple Employee Dashboard App:</p>
+  <ul>
+    <li>Create a new SAP Fiori/UI5 project using SAP Business Application Studio.</li>
+
+<li>Build a simple UI page with fields: Name, Department, Email.</li>
+
+<li>Connect the UI with a Mock OData Service (sample JSON data).</li>
+
+<li>Display employee data in a Fiori Table/List.</li>
+
+<li>Add a Details Page when clicking one employee.</li>
+  </ul>
+</div>
+
+
+</section>
+
+<!--Contact form section-->
+<section id="contact">
+<h2>CONTACT FORM</h2>
+<p> </p>
+<form>
+<label>Name:</label>
+<input type="Name"> <br><br>
+
+<label>Email:</label>
+<input type="Email"> <br><br>
+
+<label for="message">Message:</label><br>
+  <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your reason here..."></textarea><br><br>
+
+  <input type="submit" value="Submit">
+
+
+</form>
+</section>
+
+</main>
+
+<!--Footer-->
